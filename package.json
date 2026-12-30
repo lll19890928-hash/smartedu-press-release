@@ -1,0 +1,11 @@
+{
+  "name": "smartedu-press-release",
+  "version": "1.0.0",
+  "description": "华东师范大学智慧教育产教基地官方新闻稿写作与图文 Word 导出 Skill",
+  "scripts": {
+    "export-docx": "node scripts/export_docx.js"
+  },
+  "dependencies": {
+    "docx": "^9.0.0"
+  }
+}
